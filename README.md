@@ -1,6 +1,9 @@
 # Sacred Map — Tirupati
 
-An interactive sacred map of Tirumala / Tirupati temples.
+An interactive sacred map of the temples of Tirumala / Tirupati, packaged as an Android app.
+
+This repository is the app's release page: it holds no source code, only this README. The
+installable APK is published under [Releases](../../releases).
 
 ## Install (Android)
 
@@ -10,6 +13,10 @@ An interactive sacred map of Tirumala / Tirupati temples.
 2. Open the downloaded `SacredMap.apk`.
 3. Android will warn about installing from an unknown source — tap **Install anyway**.
 
-Requires Android 7+ on a 64-bit (arm64) device — any phone from roughly 2017 onward.
+### Requirements
 
-> This build is signed with a development key, so Play Protect shows a warning on install. It is safe to proceed.
+- Android 7 or newer
+- A 64-bit (arm64) device — roughly any phone from 2017 onward
+
+> This build is signed with a development key, so Play Protect shows a warning on install. To stay
+> safe, only install APKs downloaded from this repository's Releases page.
